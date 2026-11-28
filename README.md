@@ -1,4 +1,4 @@
-# Guia APIs REST — Segundo Cérebro
+# Guia APIs REST
 
 ## 1. Tema e objetivo
 
