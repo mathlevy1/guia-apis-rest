@@ -134,10 +134,10 @@ Para cada pergunta, registrar:
 
 | *Pergunta* | *Resposta obtida* | *Fontes utilizadas* |
 | ----- | ----- | ----- |
-| 1 | Explicou o conceito de API REST e sua função na comunicação entre cliente e servidor utilizando princípios como stateless e recursos via HTTP. | `13–21`, `22–51` |
-| 2 | Diferenciou os cinco métodos HTTP e apresentou exemplos práticos de uso para cada operação. | `1–12`, `22–51` |
-| 3 | Apresentou um exemplo em Python utilizando a biblioteca requests e a API JSONPlaceholder, com explicação do código. | `1–12`, `13–21`, `152–154`, `162–163` |
-| 4 | Listou os erros mais frequentes no consumo de APIs com Python e mostrou como identificá-los e tratá-los no código. | `1–12` `14–19` `20–25, 39–44, 132–146` `27–38, 87–95, 96–112, 148–163` `46–64, 68–77, 167–177` |
+| 1 | Explicou o conceito de API REST e sua função na comunicação entre cliente e servidor utilizando princípios como stateless e recursos via HTTP. | `13–21`, `22–51` (Fundamentos e HTTP) |
+| 2 | Diferenciamos os cinco métodos HTTP e apresentamos exemplos práticos de uso para cada operação. | `1–12`, `22–51` (HTTP e exemplos práticos) |
+| 3 | Apresentou um exemplo em Python utilizando a biblioteca requests e a API JSONPlaceholder, com explicação do código. | `1–12`, `13–21`, `152–154`, `162–163` (Clientes HTTP Python) |
+| 4 | Listou os erros mais frequentes no consumo de APIs com Python e mostrou como identificá-los e tratá-los no código. | `22–51`, `35–37` (Erros e códigos de status) |
 ---
 
 ## 5. Materiais complementares
