@@ -110,36 +110,13 @@ Para cada pergunta, registrar:
 
 | Pergunta | Resposta obtida | Fontes utilizadas |
 |---|---|---|
-| 1 | Explicou o conceito de API REST e sua função na comunicação entre cliente e servidor utilizando princípios como stateless e recursos via HTTP. | **#91 Tutorial Consumindo API Gratuita com Python** — Papel da API na comunicação com servidores e uso da biblioteca `requests` em Python.
-**Aprenda APIs em 10 Minutos: Guia Rápido com Exemplos Práticos para Iniciantes** — Conceito de API, analogia do restaurante e consumo de endpoints.
-**Aprenda de vez o que é uma API com esse exemplo simples em Python** — Requisições, respostas, códigos de status HTTP e manipulação de JSON com Python.
-**Arquitetura Cliente-servidor | O que é, Como Funciona e Exemplo** — Papéis de clientes e servidores na comunicação web.
-**Arquitetura Protocolar HTTP: Métodos, Endpoints, Semântica de Requisições e Estruturação de Respostas** — Conceitos do modelo REST e restrições arquiteturais de Roy Fielding.
-**HTTP Desvendado: Como o Navegador e o Servidor se Comunicam** — Protocolo HTTP como padrão de comunicação cliente-servidor.
-**O QUE É UMA API? | ENTENDA DE FORMA SIMPLES** — Analogia do restaurante/garçom, respostas JSON e códigos de status.
-**O que é API? O que é REST? O que é RESTful? Uma introdução para iniciantes em programação** — Interfaces de programação, verbos HTTP, rotas/endpoints e padronização REST.
-**REST Architectural Constraints** — Princípios da arquitetura REST e comunicação *stateless*. |
+| 1 | Explicou o conceito de API REST e sua função na comunicação entre cliente e servidor utilizando princípios como stateless e recursos via HTTP. |  |
 
-| 2 | Diferenciou os cinco métodos HTTP e apresentou exemplos práticos de uso para cada operação. | **Aprenda APIs em 10 Minutos: Guia Rápido com Exemplos Práticos para Iniciantes** — Papel dos métodos `GET`, `POST`, `PUT` e `PATCH` no consumo de APIs REST.
-**Arquitetura Protocolar HTTP: Métodos, Endpoints, Semântica de Requisições e Estruturação de Respostas** — Propriedades de segurança, idempotência e semântica (RFC 9110 e RFC 5789) para métodos HTTP.
-**Common Operations - developer.siemens.com** — Operações comuns em APIs REST (`GET`, `POST`, `PUT`, `PATCH` e `DELETE`).
-**Desvendando Requisições HTTP: Métodos, Parâmetros, Body e Status Codes para Devs** — Diferença entre `PUT` e `PATCH`, parâmetros de rota e busca, e corpo da requisição.
-**HTTP support in .NET - Microsoft Learn** — Idempotência, segurança e capacidade de cache dos métodos HTTP.
-**HTTPX vs Requests vs AIOHTTP / How to Use Python Requests Retry Effectively** — Métodos de requisição na biblioteca `requests` em Python.
-**Métodos de requisição HTTP - HTTP | MDN** — Definição e padronização dos métodos HTTP na MDN.
-**O que é API? O que é REST? O que é RESTful? / O QUE É UMA API?** — Verbos HTTP e padronização REST para iniciantes.
-**RFC 9110 - HTTP Semantics** — Especificação oficial IETF sobre métodos HTTP, idempotência e segurança. |
+| 2 | Diferenciou os cinco métodos HTTP e apresentou exemplos práticos de uso para cada operação. |  |
 
-| 3 | Apresentou um exemplo em Python utilizando a biblioteca requests e a API JSONPlaceholder, com explicação do código. | **#91 Tutorial Consumindo API Gratuita com Python** — Instalação com `pip`, `requests.get()`, `status_code`, `.json()` e leitura de dicionários.
-**Aprenda APIs em 10 Minutos: Guia Rápido com Exemplos Práticos para Iniciantes** — Conceitos iniciais de consumo de API e resposta HTTP.
-**Aprenda de vez o que é uma API com esse exemplo simples em Python** — Requisições, verificação de status `200` e conversão de JSON.
-**HTTPX vs AIOHTTP vs Requests: Which to Choose?** & **HTTPX vs Requests vs AIOHTTP: Best Python HTTP Client in 2026** — Filosofia da biblioteca e comparativo de clientes HTTP em Python. |
+| 3 | Apresentou um exemplo em Python utilizando a biblioteca requests e a API JSONPlaceholder, com explicação do código. |  |
 
-| 4 | Listou os erros mais frequentes no consumo de APIs com Python e mostrou como identificá-los e tratá-los no código. | **#91 Tutorial Consumindo API Gratuita com Python** & **Aprenda APIs em 10 Minutos** — Leitura de `resposta.status_code`, condicionais e tratamento de erros.
-**Aprenda de vez o que é uma API com esse exemplo simples em Python** — Códigos `401`, `404` e `500`, leitura com `.text`/`.content` e conversão com `.json()`.
-**Arquitetura Protocolar HTTP**, **Charge your APIs (RFC 9457)**, **Padronização de Respostas de Erro em APIs com RFC-9457** & **Padrão de Erros (RFC 9457)** — Especificação RFC 9457 (*Problem Details*) e campos `type`, `title`, `status`, `detail` e `instance`.
-**Arquitetura, Concorrência e Padrões de Resiliência no Consumo de APIs com Python**, **HTTPX vs. Requests vs. AIOHTTP**, **How to Use Python Requests Retry Effectively** & **Python Requests Retry** — Exceções do `requests`, `timeout`, `raise_for_status()` e *retries* com `HTTPAdapter` e `Retry`.
-**Códigos de status de respostas HTTP MDN**, **Desvendando Requisições HTTP** & **RFC 9110 - HTTP Semantics** — Classificação e semântica de erros `4xx` e `5xx`. |
+| 4 | Listou os erros mais frequentes no consumo de APIs com Python e mostrou como identificá-los e tratá-los no código. |  |
 
 ---
 
