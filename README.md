@@ -14,7 +14,7 @@ Compreender os fundamentos e o funcionamento das APIs REST, explorando os métod
 
 ---
 
-## ## 2. Fontes utilizadas e critérios de confiabilidade
+## 2. Fontes utilizadas e critérios de confiabilidade
 
 O projeto utiliza 48 fontes de pesquisa, organizadas em oito categorias temáticas. As fontes foram selecionadas considerando sua relevância para o estudo de APIs REST e o aprendizado de consumo de APIs utilizando Python.
 
