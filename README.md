@@ -134,7 +134,7 @@ Para cada pergunta, registrar:
 Além das respostas às perguntas, foram utilizados os recursos do NotebookLM para organizar e apresentar o conhecimento.
 
 - **Mapa mental:** visão geral dos conceitos relacionados às APIs REST.
-- **Apresentação de slides:** (Material/APIs_REST_com_Python.pdf).
+- **Apresentação de slides:** [Acessar pasta Material](Material/APIs_REST_com_Python.pdf).
 
 ---
 
