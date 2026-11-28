@@ -140,7 +140,7 @@ Além das respostas às perguntas, foram utilizados os recursos do NotebookLM pa
 
 ## 6. Notebook compartilhado
 
-**Link de acesso:** [INSERIR LINK DO NOTEBOOK COMPARTILHADO]
+**Link de acesso:** https://notebook.google.com/notebook/6796aa07-d0d3-4243-a6ef-b1e7a09c5434
 
 ---
 
