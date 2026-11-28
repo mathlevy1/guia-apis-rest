@@ -14,30 +14,54 @@ Compreender os fundamentos e o funcionamento das APIs REST, explorando os métod
 
 ---
 
-## 2. Fontes utilizadas e critérios de confiabilidade
+## ## 2. Fontes utilizadas e critérios de confiabilidade
 
-Foram selecionadas fontes relacionadas aos fundamentos de APIs REST, protocolo HTTP, autenticação, segurança, tratamento de erros e consumo de APIs utilizando Python.
+O projeto utiliza 48 fontes de pesquisa, organizadas em oito categorias temáticas. As fontes foram selecionadas considerando sua relevância para o estudo de APIs REST e o aprendizado de consumo de APIs utilizando Python.
 
-A seleção das fontes considera os seguintes critérios:
+### 2.1. Critérios de seleção
 
-- **Credibilidade:** identificação do autor ou da instituição responsável pelo conteúdo.
-- **Precisão técnica:** informações corretas e fundamentadas.
-- **Atualidade:** conteúdo atualizado ou cujas informações continuam tecnicamente válidas.
-- **Clareza didática:** explicações compreensíveis para estudantes iniciantes.
-- **Relevância:** relação direta com o objetivo do projeto.
+Para avaliar a qualidade das fontes, foram considerados seis critérios:
+
+- **Credibilidade:** identificação do autor, instituição ou organização responsável.
+- **Precisão técnica:** consistência e fundamentação das informações apresentadas.
+- **Atualidade:** conteúdo atualizado ou conceitos que continuam tecnicamente válidos.
+- **Clareza didática:** facilidade de compreensão para estudantes iniciantes.
+- **Relevância:** relação direta com os objetivos do projeto.
 - **Aplicabilidade:** presença de exemplos, demonstrações ou exercícios práticos.
 
-### Relação das fontes
+### 2.2. Principais referências
 
-| Fonte | Assunto abordado | Por que foi selecionada |
+Algumas fontes receberam destaque por sua autoridade técnica, acadêmica ou institucional.
+
+| Fonte | Instituição ou origem | Motivo da confiança |
 |---|---|---|
-| [Inserir nome e link] | APIs REST | [Justificar] |
-| [Inserir nome e link] | Protocolo HTTP | [Justificar] |
-| [Inserir nome e link] | Python e Requests | [Justificar] |
-| [Inserir nome e link] | Autenticação e segurança | [Justificar] |
-| [Inserir nome e link] | Tratamento de erros | [Justificar] |
+| Fielding Dissertation: Chapter 5 — Representational State Transfer (REST) | Trabalho acadêmico de Roy Fielding | Referência acadêmica fundamental para compreender os princípios arquiteturais do REST. |
+| RFC 9110 — HTTP Semantics | IETF | Especificação técnica que documenta a semântica do protocolo HTTP. |
+| RFC 9457 — Problem Details for HTTP APIs | IETF | Especificação técnica sobre a padronização de respostas de erro em APIs HTTP. |
+| HTTP e Métodos de requisição HTTP | MDN Web Docs | Documentação técnica de referência para compreender o protocolo e seus métodos. |
+| Códigos de status de respostas HTTP | MDN Web Docs | Material de referência para interpretar as respostas HTTP. |
+| Trabalhando com JSON | MDN Web Docs | Documentação de apoio sobre o formato JSON. |
+| HTTP support in .NET | Microsoft Learn | Documentação técnica publicada pela Microsoft. |
+| Common Operations | Siemens Developer Documentation | Documentação técnica institucional sobre operações. |
 
-*Observação: preencher esta tabela com os títulos e links reais das fontes adicionadas ao NotebookLM.*
+### 2.3. Fontes complementares
+
+Além das referências principais, foram utilizadas fontes complementares para ampliar a compreensão e apresentar aplicações práticas.
+
+As fontes estão organizadas nas seguintes categorias:
+
+1. **APIs REST:** fundamentos, arquitetura e conceitos de REST.
+2. **Autenticação e Acesso:** tokens, autenticação e controle de acesso.
+3. **Clientes HTTP Python:** bibliotecas Requests, HTTPX e AIOHTTP.
+4. **Desenvolvimento Web:** JSON, paginação e arquitetura cliente-servidor.
+5. **Idempotência e Segurança:** segurança dos métodos HTTP e prevenção de operações duplicadas.
+6. **Protocolo HTTP:** métodos, parâmetros, requisições e códigos de status.
+7. **Resiliência e Retentativas:** repetição de requisições e recuperação de falhas.
+8. **Tratamento de Erros:** padronização e interpretação de erros em APIs.
+
+Foram incluídos artigos técnicos, tutoriais, vídeos educativos e discussões de comunidades de programação. Esses materiais complementam as referências principais, sendo considerados de acordo com a autoria, a qualidade das explicações e a consistência técnica.
+
+**Observação:** a inclusão de uma fonte no notebook não significa que todas as suas informações foram automaticamente consideradas confiáveis. A seleção e a avaliação devem considerar os critérios estabelecidos para o projeto.
 
 ---
 
