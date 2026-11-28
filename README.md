@@ -120,8 +120,8 @@ Para cada pergunta, registrar:
 
 Além das respostas às perguntas, foram utilizados os recursos do NotebookLM para organizar e apresentar o conhecimento.
 
-- **Mapa mental:** [Visualizar mapa mental (PNG)](Material/NotebookLM_Mind_Map.png)  [Parte 2](Material/NotebookLM_Mind_Map(1).png)  [Parte 3](Material/NotebookLM_Mind_Map(2).png)  [Parte 4](Material/NotebookLM_Mind_Map(3).png)  [Parte 5](Material/NotebookLM_Mind_Map(4).png)  — visão geral dos conceitos relacionados às APIs REST.
-- **Apresentação de slides:** [Acessar pasta Material](Material/APIs_REST_com_Python.pdf).
+- **Mapa mental:** [Visualizar mapa mental (PNG)](Material/NotebookLM_Mind_Map.png), [Parte 2](Material/NotebookLM_Mind_Map(1).png), [Parte 3](Material/NotebookLM_Mind_Map(2).png), [Parte 4](Material/NotebookLM_Mind_Map(3).png), [Parte 5](Material/NotebookLM_Mind_Map(4).png)  — visão geral dos conceitos relacionados às APIs REST.
+- **Apresentação de slides:** [Acessar Material](Material/APIs_REST_com_Python.pdf).
 
 ---
 
